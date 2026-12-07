@@ -1,5 +1,7 @@
 # RhenCloud's Blog
 
+**[Public Archive] 功能已合并至 [Cloud-Home](https://github.com/RhenCloud/Cloud-Home)**
+
 一个基于 Nuxt 3 + Vue 3 + Tailwind CSS 构建的现代化技术博客平台。
 
 [![Build and Deploy](https://github.com/RhenCloud/Cloud-Blog/actions/workflows/build.yml/badge.svg)](https://github.com/RhenCloud/Cloud-Blog/actions/workflows/build.yml)
